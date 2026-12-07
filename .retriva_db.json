@@ -1,0 +1,419 @@
+{
+  "users": [
+    {
+      "id": "user_alex",
+      "name": "Alex Vance",
+      "email": "alex.vance@example.com",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=250&q=80",
+      "phone": "+1 (555) 234-8901",
+      "trustScore": 98,
+      "verified": true,
+      "createdAt": "2026-01-15T10:00:00Z"
+    },
+    {
+      "id": "user_marcus",
+      "name": "Marcus Chen",
+      "email": "marcus.chen@example.com",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=250&q=80",
+      "phone": "+1 (555) 876-5432",
+      "trustScore": 94,
+      "verified": true,
+      "createdAt": "2026-02-01T14:30:00Z"
+    },
+    {
+      "id": "user_sophia",
+      "name": "Sophia Patel",
+      "email": "sophia.patel@example.com",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=250&q=80",
+      "phone": "+1 (555) 345-6789",
+      "trustScore": 96,
+      "verified": true,
+      "createdAt": "2026-02-12T09:15:00Z"
+    }
+  ],
+  "items": [
+    {
+      "id": "item_101",
+      "type": "lost",
+      "title": "Apple iPhone 15 Pro (Natural Titanium)",
+      "category": "Electronics",
+      "description": "Lost my iPhone 15 Pro with a transparent MagSafe case. Has a small superficial scratch near the speaker grill on the bottom right. Lockscreen shows a mountain sunrise and Japanese calligraphy wallpaper.",
+      "brand": "Apple",
+      "color": "Natural Titanium / Grey",
+      "location": {
+        "address": "Grand Central Terminal, Main Concourse",
+        "city": "New York",
+        "area": "Midtown Manhattan",
+        "landmark": "Near the Information Clock Booth",
+        "lat": 40.7527,
+        "lng": -73.9772
+      },
+      "date": "2026-11-04",
+      "time": "18:45",
+      "images": [
+        "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=800&q=80"
+      ],
+      "distinctiveFeatures": [
+        "Transparent MagSafe case with slight yellow tint along bumper",
+        "Small scratch on bottom right speaker grill",
+        "Mountain sunrise lock screen"
+      ],
+      "secretIdentifiers": "Apple ID initials A.V., emergency contact displays Dr. Vance",
+      "reward": "$150 Cash Reward upon return",
+      "status": "active",
+      "userId": "user_alex",
+      "userContact": {
+        "name": "Alex Vance",
+        "email": "alex.vance@example.com",
+        "phone": "+1 (555) 234-8901",
+        "showPhone": true
+      },
+      "matchCount": 1,
+      "createdAt": "2026-11-04T20:10:00Z",
+      "updatedAt": "2026-11-04T20:10:00Z"
+    },
+    {
+      "id": "item_102",
+      "type": "found",
+      "title": "Titanium iPhone in Clear Protective Case",
+      "category": "Electronics",
+      "description": "Found a modern high-end grey/titanium iPhone lying on a wooden bench near the Grand Central dining concourse escalator. Device is currently locked in Airplane mode with 42% battery. Clean screen with clear case.",
+      "brand": "Apple",
+      "color": "Titanium Grey",
+      "location": {
+        "address": "Grand Central Terminal, Lower Dining Concourse",
+        "city": "New York",
+        "area": "Midtown Manhattan",
+        "landmark": "Bench right beside Shake Shack escalator",
+        "lat": 40.7529,
+        "lng": -73.9775
+      },
+      "date": "2026-11-04",
+      "time": "19:10",
+      "images": [
+        "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=800&q=80"
+      ],
+      "distinctiveFeatures": [
+        "Clear silicone shell case",
+        "Triple camera lens layout",
+        "Battery level ~42%, shows mountain photo on lock display"
+      ],
+      "secretIdentifiers": "",
+      "status": "active",
+      "holdingStatus": "with_finder",
+      "userId": "user_marcus",
+      "userContact": {
+        "name": "Marcus Chen",
+        "email": "marcus.chen@example.com",
+        "phone": "+1 (555) 876-5432",
+        "showPhone": false
+      },
+      "matchCount": 2,
+      "createdAt": "2026-11-04T21:00:00Z",
+      "updatedAt": "2026-11-04T21:00:00Z"
+    },
+    {
+      "id": "item_103",
+      "type": "lost",
+      "title": "Vintage Tan Leather Bifold Wallet (Bellroy)",
+      "category": "Wallets & Bags",
+      "description": "Lost my brown leather Bellroy wallet containing California Driver’s License under Sophia Patel, two blue credit cards, MetroCard, and an old polaroid photo tucked in the currency bill sleeve.",
+      "brand": "Bellroy",
+      "color": "Caramel Tan / Cognac Brown",
+      "location": {
+        "address": "Washington Square Park, South Lawn",
+        "city": "New York",
+        "area": "Greenwich Village",
+        "landmark": "Under the elm trees near chess tables",
+        "lat": 40.7308,
+        "lng": -73.9973
+      },
+      "date": "2026-11-05",
+      "time": "14:30",
+      "images": [
+        "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80"
+      ],
+      "distinctiveFeatures": [
+        "Embossed owl logo on bottom corner",
+        "Polaroid photo of two people at beach inside bill fold",
+        "Noticeable patina and stitch wear along the spine"
+      ],
+      "secretIdentifiers": "Last 4 digits of California DL ending in 8842",
+      "reward": "$80 & infinite gratitude",
+      "status": "active",
+      "userId": "user_sophia",
+      "userContact": {
+        "name": "Sophia Patel",
+        "email": "sophia.patel@example.com",
+        "phone": "+1 (555) 345-6789",
+        "showPhone": true
+      },
+      "matchCount": 1,
+      "createdAt": "2026-11-05T16:00:00Z",
+      "updatedAt": "2026-11-05T16:00:00Z"
+    },
+    {
+      "id": "item_104",
+      "type": "found",
+      "title": "Brown Leather Slim Wallet with Cards",
+      "category": "Wallets & Bags",
+      "description": "Picked up a worn cognac leather men’s/unisex slim wallet found on a park bench in Washington Square. Safe in my possession, all credit cards intact. Please specify the name on the ID to claim.",
+      "brand": "Bellroy / Unspecified",
+      "color": "Tan / Light Brown",
+      "location": {
+        "address": "Washington Square Park, Chess Table Area",
+        "city": "New York",
+        "area": "Greenwich Village",
+        "landmark": "Wooden park bench near fountain path",
+        "lat": 40.731,
+        "lng": -73.9975
+      },
+      "date": "2026-11-05",
+      "time": "15:15",
+      "images": [
+        "https://images.unsplash.com/photo-1517254793880-056704c3e838?auto=format&fit=crop&w=800&q=80"
+      ],
+      "distinctiveFeatures": [
+        "Contains state driver license and payment cards",
+        "Small embossed bird/owl logo mark",
+        "Well broken-in leather patina"
+      ],
+      "secretIdentifiers": "",
+      "status": "active",
+      "holdingStatus": "with_finder",
+      "userId": "user_alex",
+      "userContact": {
+        "name": "Alex Vance",
+        "email": "alex.vance@example.com",
+        "phone": "+1 (555) 234-8901",
+        "showPhone": false
+      },
+      "matchCount": 1,
+      "createdAt": "2026-11-05T17:20:00Z",
+      "updatedAt": "2026-11-05T17:20:00Z"
+    },
+    {
+      "id": "item_105",
+      "type": "lost",
+      "title": "Sony WH-1000XM5 Matte Black Headphones in Hard Case",
+      "category": "Electronics",
+      "description": "Left my black Sony noise-canceling headphones inside their original grey felt zip case on the uptown 4/5 express subway train. Right ear cup has a tiny white vinyl sticker of a moon.",
+      "brand": "Sony",
+      "color": "Matte Black",
+      "location": {
+        "address": "Lexington Ave Line, Uptown 4 Train",
+        "city": "New York",
+        "area": "Manhattan Transit",
+        "landmark": "Between Union Square and 59th St",
+        "lat": 40.7359,
+        "lng": -73.9911
+      },
+      "date": "2026-11-03",
+      "time": "08:30",
+      "images": [
+        "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=800&q=80"
+      ],
+      "distinctiveFeatures": [
+        "Crescent moon sticker on outer right ear cup",
+        "Felt zippered case with auxiliary cable and airline adapter inside",
+        "Headband adjusted to widest setting"
+      ],
+      "secretIdentifiers": "Serial number on inside of left hinge ending in 904",
+      "reward": "$50",
+      "status": "active",
+      "userId": "user_marcus",
+      "userContact": {
+        "name": "Marcus Chen",
+        "email": "marcus.chen@example.com",
+        "phone": "+1 (555) 876-5432",
+        "showPhone": true
+      },
+      "matchCount": 0,
+      "createdAt": "2026-11-03T11:00:00Z",
+      "updatedAt": "2026-11-03T11:00:00Z"
+    },
+    {
+      "id": "item_106",
+      "type": "found",
+      "title": "Golden Retriever Pup (Red Collar with Bell)",
+      "category": "Pets",
+      "description": "Found a friendly young male Golden Retriever wandering without an owner near Brooklyn Bridge Park Pier 1. Wearing a red nylon collar with a small brass bell, no name tag attached. Safe, hydrated, and staying with local park ranger office.",
+      "brand": "Golden Retriever",
+      "color": "Golden / Cream",
+      "location": {
+        "address": "Brooklyn Bridge Park, Pier 1 Promenade",
+        "city": "New York",
+        "area": "DUMBO / Brooklyn Heights",
+        "landmark": "Near the carousel entrance",
+        "lat": 40.7028,
+        "lng": -73.9965
+      },
+      "date": "2026-11-06",
+      "time": "11:00",
+      "images": [
+        "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=80"
+      ],
+      "distinctiveFeatures": [
+        "Red collar with little brass bell",
+        "Very gentle, knows \"sit\" command",
+        "Small white patch on chest fur"
+      ],
+      "secretIdentifiers": "",
+      "status": "active",
+      "holdingStatus": "with_security",
+      "userId": "user_sophia",
+      "userContact": {
+        "name": "Sophia Patel",
+        "email": "sophia.patel@example.com",
+        "phone": "+1 (555) 345-6789",
+        "showPhone": true
+      },
+      "matchCount": 0,
+      "createdAt": "2026-11-06T12:00:00Z",
+      "updatedAt": "2026-11-06T12:00:00Z"
+    }
+  ],
+  "matches": [
+    {
+      "id": "match_001",
+      "lostItemId": "item_101",
+      "foundItemId": "item_102",
+      "confidenceScore": 94,
+      "status": "suggested",
+      "reasoning": "Extremely high probability match. Both reports describe an Apple iPhone 15 Pro in natural titanium with a transparent bumper case at Grand Central Terminal on November 4th, separated by only 25 minutes and 40 meters (Main Concourse vs Dining Concourse escalator). Both note a mountain wallpaper on the lock screen.",
+      "breakdown": {
+        "itemTypeScore": 98,
+        "colorVisualScore": 95,
+        "brandModelScore": 96,
+        "distinctiveFeaturesScore": 92,
+        "locationProximityScore": 96,
+        "dateTimeScore": 94
+      },
+      "keyMatches": [
+        "Identical model: iPhone 15 Pro in Titanium Grey/Natural",
+        "Identical case: Transparent MagSafe bumper shell",
+        "Same location: Grand Central Terminal (within 100 feet)",
+        "Same date & 25-minute timeline window",
+        "Confirmed mountain scenic lock screen photo"
+      ],
+      "differencesToVerify": [
+        "Lost report mentions scratch on bottom right speaker grill",
+        "Finder has phone locked in Airplane mode; owner should confirm lock code or emergency contact info"
+      ],
+      "recommendedVerificationQuestion": "Ask the claimant to state the emergency contact name shown on the Medical ID screen or describe the Japanese calligraphy text above the mountain photo.",
+      "createdAt": "2026-11-04T21:05:00Z"
+    },
+    {
+      "id": "match_002",
+      "lostItemId": "item_103",
+      "foundItemId": "item_104",
+      "confidenceScore": 92,
+      "status": "suggested",
+      "reasoning": "High confidence match. Both reports involve a tan/cognac brown leather Bellroy wallet with an embossed owl/bird logo lost and recovered within Washington Square Park near the chess tables on November 5th within 45 minutes of each other.",
+      "breakdown": {
+        "itemTypeScore": 95,
+        "colorVisualScore": 90,
+        "brandModelScore": 92,
+        "distinctiveFeaturesScore": 94,
+        "locationProximityScore": 95,
+        "dateTimeScore": 92
+      },
+      "keyMatches": [
+        "Brand & style: Bellroy slim bifold leather wallet",
+        "Distinctive owl/bird logo stamp on leather exterior",
+        "Exact location: Washington Square Park chess tables",
+        "Timeline aligns: lost 14:30, found 15:15 on same afternoon"
+      ],
+      "differencesToVerify": [
+        "Finder has verified presence of an ID card; claimant must verify name on ID",
+        "Claimant mentions a hidden polaroid photo inside the currency pocket"
+      ],
+      "recommendedVerificationQuestion": "Request the claimant to provide the full legal name and issuing state on the driver license, as well as describing who appears in the tucked polaroid photo.",
+      "createdAt": "2026-11-05T17:25:00Z"
+    }
+  ],
+  "claims": [],
+  "messages": [
+    {
+      "id": "msg_001",
+      "conversationId": "conv_101_102",
+      "itemId": "item_102",
+      "itemTitle": "Titanium iPhone in Clear Protective Case",
+      "senderId": "user_alex",
+      "senderName": "Alex Vance",
+      "senderAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=250&q=80",
+      "receiverId": "user_marcus",
+      "content": "Hi Marcus, RETRIVA AI matched your found report with my lost iPhone at Grand Central. I lost it right around 6:45 PM by the concourse. Does it show a sunrise mountain on the lock screen?",
+      "timestamp": "2026-11-04T21:30:00Z"
+    },
+    {
+      "id": "msg_002",
+      "conversationId": "conv_101_102",
+      "itemId": "item_102",
+      "itemTitle": "Titanium iPhone in Clear Protective Case",
+      "senderId": "user_marcus",
+      "senderName": "Marcus Chen",
+      "senderAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=250&q=80",
+      "receiverId": "user_alex",
+      "content": "Hello Alex! Yes, it does have a scenic mountain sunrise lockscreen! Can you submit an ownership claim with your passcode digits or Medical ID emergency contact name so we can verify safely?",
+      "timestamp": "2026-11-04T21:35:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1794035429804_2",
+      "userId": "user_marcus",
+      "title": "Potential Owner Detected (70%)",
+      "message": "A lost report matching the item you found was detected: \"Test Bose Earbuds\".",
+      "type": "match",
+      "relatedItemId": "item_1794035422802_we1b",
+      "relatedMatchId": "match_1794035429804_2k32e",
+      "read": false,
+      "createdAt": "2026-11-07T07:10:29.804Z"
+    },
+    {
+      "id": "notif_1794035429804_1",
+      "userId": "user_alex",
+      "title": "AI Match Alert: 70% match!",
+      "message": "RETRIVA matched your lost \"Test Bose Earbuds\" with a found \"Titanium iPhone in Clear Protective Case\".",
+      "type": "match",
+      "relatedItemId": "item_102",
+      "relatedMatchId": "match_1794035429804_2k32e",
+      "read": false,
+      "createdAt": "2026-11-07T07:10:29.804Z"
+    },
+    {
+      "id": "notif_001",
+      "userId": "user_alex",
+      "title": "High Confidence AI Match Found! (94%)",
+      "message": "RETRIVA AI detected a 94% match between your lost iPhone 15 Pro and a found item at Grand Central Terminal.",
+      "type": "match",
+      "relatedItemId": "item_102",
+      "relatedMatchId": "match_001",
+      "read": false,
+      "createdAt": "2026-11-04T21:05:00Z"
+    },
+    {
+      "id": "notif_002",
+      "userId": "user_marcus",
+      "title": "Potential Owner Located via AI",
+      "message": "A lost report matching the Titanium iPhone you found was registered by Alex Vance.",
+      "type": "match",
+      "relatedItemId": "item_101",
+      "relatedMatchId": "match_001",
+      "read": true,
+      "createdAt": "2026-11-04T21:05:00Z"
+    },
+    {
+      "id": "notif_003",
+      "userId": "user_sophia",
+      "title": "Potential Wallet Match (92%)",
+      "message": "A found Bellroy leather wallet in Washington Square matches your report.",
+      "type": "match",
+      "relatedItemId": "item_104",
+      "relatedMatchId": "match_002",
+      "read": false,
+      "createdAt": "2026-11-05T17:25:00Z"
+    }
+  ]
+}

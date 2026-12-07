@@ -1,0 +1,6 @@
+{
+  "name": "RETRIVA - AI-Powered Lost & Found Platform",
+  "description": "An intelligent lost-and-found platform that uses Gemini AI for smart item matching, image feature analysis, and an interactive recovery assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
